@@ -198,25 +198,25 @@ Dovezi pentru cele cinci cereri din tabel:
 
 1. De ce este utilizată metoda HTTP GET pentru obținerea informațiilor despre studenți?
 
-   *Răspuns propriu: de completat.*
+   Metoda HTTP GET este desemnată pentru cererea datelor de la server.
 
 2. Care este diferența dintre `HttpResponse` și `JsonResponse` în Django?
 
-   *Răspuns propriu: de completat.*
+   `HttpResponse` este utilizat pentru a returna răspunsuri HTTP sub formă de text și HTML. `JsonResponse` este specializat pe transmiterea datelor sub formă JSON, fiind utilizat în REST APIs pentru comunicarea dintre frontend și backend.
 
 3. Cum identifică Django funcția care trebuie executată pentru un anumit URL?
 
-   *Răspuns propriu: de completat.*
+   Django compară URL-ul primit cu `urlpatterns` definite în `urls.py`. Path-ul care coincide cu URL-ul va fi sursa pentru funcția de executat.
 
 4. De ce este potrivit codul HTTP 404 atunci când studentul solicitat nu există?
 
-   *Răspuns propriu: de completat.*
+   Codul HTTP 404 este codul standard pentru indicarea faptului că o resursă solicitată din partea serverului nu există.
 
 ## Declararea utilizării instrumentelor de inteligență artificială
 
 Dacă ați folosit instrumente de inteligență artificială, precizați care au fost acestea, pentru ce le-ați folosit și cum ați verificat rezultatele, conform fișei disciplinei. Dacă nu ați folosit astfel de instrumente, menționați acest lucru.
 
-*Declarație individuală: de completat.*
+*Declar că am folosit ChatGPT pentru a verifica corectitudinea răspunsurilor oferite. Argumentarea propusă de IAGen a fost verificată prin consultarea documentației oficiale Django.*
 
 ## Predare
 
